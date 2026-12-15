@@ -37,7 +37,7 @@ You can use it to make your own calendar for any year.
 
 Each page starts with a devotional image next to a health message:
 
-![Top sections of all six pages](Telugu_Calendar_Kit/docs/images/top_sections.jpg)
+![Top sections of all six pages](docs/images/top_sections.jpg)
 
 | Page | God | Health topic |
 |---|---|---|
@@ -52,7 +52,7 @@ Each page starts with a devotional image next to a health message:
 
 This section shows the hospital, doctor, services, Sunday clinic and emergency contact. It is recoloured to match each page's theme.
 
-![Bottom section](Telugu_Calendar_Kit/docs/images/bottom_section.jpg)
+![Bottom section](docs/images/bottom_section.jpg)
 
 ---
 
@@ -61,7 +61,7 @@ This section shows the hospital, doctor, services, Sunday clinic and emergency c
 ### 1. Install (one time)
 
 ```bash
-git clone https://github.com/<your-username>/telugu-wall-calendar.git
+git clone https://github.com/DineshReddy1996/telugu-wall-calendar.git
 cd telugu-wall-calendar
 pip install -r requirements.txt
 playwright install chromium
@@ -183,11 +183,11 @@ docs/images/             pictures used in this README
 
 Page 1, January–February 2027 (Royal Navy Gold):
 
-![Page 1 full view](Telugu_Calendar_Kit/docs/images/page1_full.jpg)
+![Page 1 full view](docs/images/page1_full.jpg)
 
 ## 📚 All six pages
 
-![All six pages](Telugu_Calendar_Kit/docs/images/all_six_pages.jpg)
+![All six pages](docs/images/all_six_pages.jpg)
 
 ---
 
