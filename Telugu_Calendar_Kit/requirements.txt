@@ -1,0 +1,8 @@
+playwright>=1.40      # then run:  playwright install chromium
+pikepdf>=8
+Pillow>=10
+img2pdf>=0.5          # only for --dpi flattened PDFs
+numpy                 # only for design_src scripts
+# System tool needed: poppler-utils (pdftoppm)
+#   Windows: install Poppler and add its bin folder to PATH
+#   macOS:   brew install poppler      Linux: sudo apt install poppler-utils
